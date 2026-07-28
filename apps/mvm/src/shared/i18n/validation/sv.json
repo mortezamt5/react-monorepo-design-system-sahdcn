@@ -1,0 +1,17 @@
+{
+  "validation": {
+    "required": "Detta fält är obligatoriskt",
+    "invalid_type": "Ogiltigt värde",
+    "invalid_email": "Ogiltig e-postadress",
+    "min_length": "Måste innehålla minst {{min}} tecken",
+    "max_length": "Får innehålla högst {{max}} tecken",
+    "min_value": "Måste vara större än eller lika med {{min}}",
+    "max_value": "Måste vara mindre än eller lika med {{max}}",
+    "invalid_url": "Ogiltig URL",
+    "invalid_phone": "Ogiltigt telefonnummer",
+    "password_min_length": "Lösenordet måste innehålla minst {{min}} tecken",
+    "password_mismatch": "Lösenorden matchar inte",
+    "invalid_server": "Ogiltig serveradress",
+    "server_required": "Serveradress krävs"
+  }
+}

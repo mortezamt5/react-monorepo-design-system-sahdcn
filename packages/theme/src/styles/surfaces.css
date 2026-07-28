@@ -1,0 +1,19 @@
+:root {
+        --surface-app: transparent;
+
+        --surface-sidebar: var(--color-sidebar);
+
+        --surface-header: color-mix(in srgb,
+                        var(--color-header) 88%,
+                        transparent);
+
+        --surface-card: var(--color-card);
+
+        --surface-dropdown: var(--color-popover);
+
+        --surface-dialog: var(--color-popover);
+
+        --surface-widget: color-mix(in srgb,
+                        var(--color-card) 96%,
+                        white);
+}

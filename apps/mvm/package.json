@@ -1,0 +1,65 @@
+{
+  "name": "@repo/mvm",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "main": "electron/electron.js",
+  "scripts": {
+    "dev": "pnpm run dev:web",
+    "dev:web": "vite --mode web",
+    "dev:desktop": "concurrently \"vite --mode desktop --port 5173\" \"wait-on http://localhost:5173 && electron electron/electron.js\"",
+    "build": "pnpm run build:web",
+    "build:web": "tsc -b && vite build --mode web",
+    "build:desktop": "tsc -b && vite build --mode desktop && electron-builder",
+    "typecheck": "tsc --noEmit"
+  },
+  "build": {
+    "appId": "com.liftcom-mvm.app",
+    "productName": "Liftcom MvM",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist-desktop/**/*",
+      "electron/**/*"
+    ],
+    "mac": {
+      "target": "dmg"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "linux": {
+      "target": "AppImage"
+    }
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^5.5.7",
+    "@repo/icons": "workspace:*",
+    "@repo/theme": "workspace:*",
+    "@repo/ui": "workspace:*",
+    "@repo/validation": "workspace:*",
+    "axios": "^1.18.1",
+    "i18next": "^26.3.6",
+    "i18next-browser-languagedetector": "^8.2.1",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "react-hook-form": "catalog:",
+    "react-i18next": "catalog:",
+    "react-router": "^8.3.0",
+    "react-router-dom": "^7.18.0",
+    "zod": "catalog:",
+    "zustand": "^5.0.14"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "@vitejs/plugin-react": "catalog:",
+    "concurrently": "^10.0.3",
+    "electron": "^42.5.0",
+    "electron-is-dev": "^3.0.1",
+    "vite": "catalog:",
+    "wait-on": "^9.0.10"
+  }
+}

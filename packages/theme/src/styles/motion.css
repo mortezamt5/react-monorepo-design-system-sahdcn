@@ -1,0 +1,57 @@
+.motion-lift {
+
+  transition:
+    transform var(--duration-normal) var(--ease-emphasized),
+    box-shadow var(--duration-normal) var(--ease-emphasized);
+
+}
+
+.motion-lift:hover {
+
+  transform:
+    translateY(-2px);
+
+}
+
+.motion-lift:active {
+
+  transform:
+    translateY(1px) scale(.985);
+
+}
+
+.motion-scale {
+
+  transition:
+    transform var(--duration-fast) var(--ease-emphasized);
+
+}
+
+.motion-scale:hover {
+
+  transform:
+    scale(1.03);
+
+}
+
+.motion-scale:active {
+
+  transform:
+    scale(.98);
+
+}
+
+.motion-glow {
+
+  transition:
+    box-shadow var(--duration-normal) var(--ease-emphasized);
+
+}
+
+.motion-glow:hover {
+
+  box-shadow:
+    0 0 0 1px rgb(from var(--primary) r g b /.15),
+    0 10px 30px rgb(from var(--primary) r g b /.12);
+
+}

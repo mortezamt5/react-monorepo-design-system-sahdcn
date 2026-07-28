@@ -1,0 +1,34 @@
+{
+  "name": "liftcom",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "description": "Liftcom Platform",
+  "packageManager": "pnpm@11.15.1",
+  "scripts": {
+    "build": "pnpm turbo run build",
+    "dev:mvm:desktop": "pnpm turbo run dev:desktop --filter @repo/mvm",
+    "dev:mvm:web": "pnpm turbo run dev --filter @repo/mvm",
+    "build:mvm:desktop": "pnpm turbo run build:desktop --filter @repo/mvm",
+    "build:mvm:web": "pnpm turbo run build --filter @repo/mvm",
+    "typecheck": "pnpm turbo run typecheck",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "eslint": "^9.39.4",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.4.0",
+    "prettier": "^3.8.4",
+    "turbo": "^2.10.5",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.61.1"
+  }
+}

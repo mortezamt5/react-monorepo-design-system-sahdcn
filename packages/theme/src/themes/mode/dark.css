@@ -1,0 +1,246 @@
+[data-theme="dark"] {
+
+    color-scheme: dark;
+
+    /*
+    |--------------------------------------------------------------------------
+    | Base
+    |--------------------------------------------------------------------------
+    */
+
+    --background: oklch(0.145 0 0);
+    --foreground: oklch(0.985 0 0);
+
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | Surface
+    |--------------------------------------------------------------------------
+    */
+
+    --card:
+        color-mix(in oklch,
+            var(--background) 88%,
+            white);
+
+    --card-foreground:
+        var(--foreground);
+
+    --popover:
+        color-mix(in oklch,
+            var(--background) 86%,
+            white);
+
+    --popover-foreground:
+        var(--foreground);
+
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | Input
+    |--------------------------------------------------------------------------
+    */
+
+    --border:
+        color-mix(in oklch,
+            var(--background) 60%,
+            white);
+
+    --input:
+        var(--border);
+
+    --muted:
+        color-mix(in oklch,
+            var(--background) 82%,
+            white);
+
+    --muted-foreground:
+        oklch(0.72 0 0);
+
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | Accent
+    |--------------------------------------------------------------------------
+    */
+
+    --accent:
+        color-mix(in oklch,
+            var(--primary) 12%,
+            transparent);
+
+    --accent-foreground:
+        var(--foreground);
+
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | Destructive
+    |--------------------------------------------------------------------------
+    */
+
+    --destructive:
+        oklch(0.66 0.22 25);
+
+    --warning:
+        oklch(71.879% 0.18589 44.93);
+        
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | Theme Surface
+    |--------------------------------------------------------------------------
+    */
+
+    --theme-surface-app:
+        var(--background);
+
+    --theme-surface-header:
+        color-mix(in oklch,
+            var(--background) 90%,
+            var(--primary) 10%);
+
+    --theme-surface-sidebar:
+        color-mix(in oklch,
+            var(--background) 92%,
+            var(--primary) 8%);
+
+    --theme-surface-card:
+        color-mix(in oklch,
+            var(--card) 95%,
+            var(--primary) 5%);
+
+    --theme-surface-widget:
+        color-mix(in oklch,
+            var(--card) 93%,
+            var(--primary) 7%);
+
+    --theme-surface-dropdown:
+        var(--popover);
+
+    --theme-surface-dialog:
+        var(--popover);
+
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | Interactive
+    |--------------------------------------------------------------------------
+    */
+
+    --theme-interactive:
+        var(--primary);
+
+    --theme-interactive-hover:
+        color-mix(in oklch,
+            var(--primary) 90%,
+            white);
+
+    --theme-interactive-active:
+        color-mix(in oklch,
+            var(--primary) 82%,
+            black);
+
+    --theme-interactive-muted:
+        color-mix(in oklch,
+            var(--primary) 10%,
+            transparent);
+
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | Focus
+    |--------------------------------------------------------------------------
+    */
+
+    --ring:
+        color-mix(in oklch,
+            var(--primary) 45%,
+            white);
+
+    --theme-focus-ring:
+        var(--ring);
+
+    --theme-selection:
+        color-mix(in oklch,
+            var(--primary) 20%,
+            transparent);
+
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | Border
+    |--------------------------------------------------------------------------
+    */
+
+    --theme-border-subtle:
+        color-mix(in oklch,
+            var(--border) 70%,
+            transparent);
+
+    --theme-border-active:
+        color-mix(in oklch,
+            var(--primary) 45%,
+            var(--border));
+
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | Status
+    |--------------------------------------------------------------------------
+    */
+
+    --theme-status-online:
+        oklch(0.72 0.18 150);
+
+    --theme-status-warning:
+        oklch(0.82 0.18 85);
+
+    --theme-status-danger:
+        oklch(0.66 0.22 25);
+
+    --theme-status-offline:
+        oklch(0.55 0 0);
+
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | Shadow
+    |--------------------------------------------------------------------------
+    */
+
+    --theme-shadow-xs:
+        0 1px 2px rgb(0 0 0 / .06);
+
+    --theme-shadow-sm:
+        0 8px 24px rgb(0 0 0 / .18);
+
+    --theme-shadow-md:
+        0 16px 42px rgb(0 0 0 / .28);
+
+    --theme-shadow-lg:
+        0 32px 80px rgb(0 0 0 / .42);
+
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | Glass
+    |--------------------------------------------------------------------------
+    */
+
+    --theme-glass-opacity: .72;
+
+    --theme-glass-blur: 18px;
+
+}

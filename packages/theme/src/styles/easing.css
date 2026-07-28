@@ -1,0 +1,21 @@
+:root {
+
+    --ease-linear:
+        linear;
+
+    --ease-standard:
+        cubic-bezier(.2, 0, 0, 1);
+
+    --ease-decelerate:
+        cubic-bezier(0, .0, .2, 1);
+
+    --ease-accelerate:
+        cubic-bezier(.4, 0, 1, 1);
+
+    --ease-emphasized:
+        cubic-bezier(.22, 1, .36, 1);
+
+    --ease-spring:
+        cubic-bezier(.34, 1.56, .64, 1);
+
+}

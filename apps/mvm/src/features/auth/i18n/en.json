@@ -1,0 +1,12 @@
+{
+  "form": {
+    "username": "Username",
+    "password": "Password",
+    "server": "Server Name",
+    "placeHolder": {
+      "username": "Enter Username",
+      "password": "Enter Password",
+      "server": "Enter Server Name"
+    }
+  }
+}

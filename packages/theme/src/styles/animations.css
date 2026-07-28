@@ -1,0 +1,61 @@
+.fade-in {
+    animation: fade-in var(--duration-fast) var(--ease-standard);
+}
+
+.scale-in {
+    animation: scale-in var(--duration-fast) var(--spring-default);
+}
+
+.slide-up {
+    animation: slide-up var(--duration-normal) var(--ease-standard);
+}
+
+.slide-down {
+    animation: slide-down var(--duration-normal) var(--ease-standard);
+}
+
+@keyframes fade-in {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes scale-in {
+    from {
+        opacity: 0;
+        transform: scale(.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes slide-up {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slide-down {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

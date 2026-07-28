@@ -1,0 +1,15 @@
+:root {
+
+    --duration-fast:
+        120ms;
+
+    --duration-normal:
+        180ms;
+
+    --duration-slow:
+        260ms;
+
+    --duration-theme:
+        320ms;
+
+}

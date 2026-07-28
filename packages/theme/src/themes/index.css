@@ -1,0 +1,11 @@
+@import "./semantic.css";
+
+@import "./mode/dark.css";
+@import "./mode/light.css";
+/* @import "./mode/system.css"; */
+
+@import "./accents/blue.css";
+@import "./accents/green.css";
+@import "./accents/purple.css";
+@import "./accents/orange.css";
+@import "./accents/red.css";

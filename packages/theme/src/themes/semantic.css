@@ -1,0 +1,132 @@
+:root {
+
+    /*
+    |--------------------------------------------------------------------------
+    | Surface
+    |--------------------------------------------------------------------------
+    */
+
+    --surface-app:
+        var(--theme-surface-app);
+
+    --surface-header:
+        var(--theme-surface-header);
+
+    --surface-sidebar:
+        var(--theme-surface-sidebar);
+
+    --surface-card:
+        var(--theme-surface-card);
+
+    --surface-widget:
+        var(--theme-surface-widget);
+
+    --surface-dropdown:
+        var(--theme-surface-dropdown);
+
+    --surface-dialog:
+        var(--theme-surface-dialog);
+
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | Interactive
+    |--------------------------------------------------------------------------
+    */
+
+    --interactive:
+        var(--theme-interactive);
+
+    --interactive-hover:
+        var(--theme-interactive-hover);
+
+    --interactive-active:
+        var(--theme-interactive-active);
+
+    --interactive-muted:
+        var(--theme-interactive-muted);
+
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | Focus & Selection
+    |--------------------------------------------------------------------------
+    */
+
+    --focus-ring:
+        var(--theme-focus-ring);
+
+    --selection:
+        var(--theme-selection);
+
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | Border
+    |--------------------------------------------------------------------------
+    */
+
+    --border-subtle:
+        var(--theme-border-subtle);
+
+    --border-active:
+        var(--theme-border-active);
+
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | Status
+    |--------------------------------------------------------------------------
+    */
+
+    --status-online:
+        var(--theme-status-online);
+
+    --status-warning:
+        var(--theme-status-warning);
+
+    --status-danger:
+        var(--theme-status-danger);
+
+    --status-offline:
+        var(--theme-status-offline);
+
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | Shadow
+    |--------------------------------------------------------------------------
+    */
+
+    /* --shadow-xs:
+        var(--theme-shadow-xs);
+
+    --shadow-sm:
+        var(--theme-shadow-sm);
+
+    --shadow-md:
+        var(--theme-shadow-md);
+
+    --shadow-lg:
+        var(--theme-shadow-lg); */
+
+
+
+    /*
+    |--------------------------------------------------------------------------
+    | Glass
+    |--------------------------------------------------------------------------
+    */
+
+    --glass-opacity:
+        var(--theme-glass-opacity);
+
+    --glass-blur:
+        var(--theme-glass-blur);
+
+}
