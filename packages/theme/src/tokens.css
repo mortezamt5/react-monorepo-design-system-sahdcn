@@ -10,3 +10,26 @@
     --transition-slow: 350ms;
 
 }
+
+[data-theme="light"] {
+
+    --status-idle: hsl(217 91% 60%);
+    --status-busy: hsl(0 84% 60%);
+    --status-inuse: hsl(11, 95%, 53%);
+    --status-hold: hsl(300, 84%, 55%);
+    --status-ringing: hsl(48 96% 53%);
+    --status-offline: hsl(240 5% 65%);
+
+}
+
+
+[data-theme="dark"] {
+
+    --status-idle: hsl(217 90% 65%);
+    --status-busy: hsl(0 72% 60%);
+    --status-inuse: hsl(9, 90%, 55%);
+    --status-hold: hsl(300, 84%, 55%);
+    --status-ringing: hsl(48 95% 60%);
+    --status-offline: hsl(240 5% 55%);
+
+}

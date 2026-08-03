@@ -1,8 +1,8 @@
-# @repo/tailwind-config
+# @liftcom/tailwind-config
 
 Shared Tailwind theme for all Liftcom applications.
 
 Usage:
 
 ```css
-@import "@repo/tailwind-config";
+@import "@liftcom/tailwind-config";

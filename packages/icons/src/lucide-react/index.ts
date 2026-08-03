@@ -9,6 +9,7 @@ export {
   User,
   Phone,
   KeyRound,
+  LogIn,
   LogOut,
   Moon,
   PhoneCall,
@@ -43,6 +44,20 @@ export {
   Pause,
   Play,
   BellRing,
-  LoaderCircle
+  LoaderCircle,
+  Logs,
+  Radio,
+  CircleCheck,
+  CircleX,
+  Network,
+  Server,
+  UserRoundCheck,
+  RefreshCcw,
+  EthernetPort,
+  Cloud,
+  Grid3X3,
+  Grid2X2,
+  LayoutTemplate,
+  Unplug
 } from 'lucide-react';
 export type { LucideIcon } from 'lucide-react';
