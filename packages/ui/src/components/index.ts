@@ -12,8 +12,12 @@ export * from './ui/dropdown-menu';
 export * from './ui/form';
 export * from './ui/toast';
 export * from './ui/badge';
+export * from './ui/command';
+export * from './ui/popover';
 export * from './form/host-field';
 export * from './form/text-field';
 export * from './form/password-field';
 export * from './form/checkbox-field';
 export * from './form/select-field';
+export * from './data-grid'
+export * from './data-select'

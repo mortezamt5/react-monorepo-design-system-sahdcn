@@ -58,6 +58,20 @@ export {
   Grid3X3,
   Grid2X2,
   LayoutTemplate,
-  Unplug
+  Unplug,
+  ArrowUpDown,
+  GalleryThumbnails,
+  PanelLeftClose,
+  PanelLeftOpen,
+  GroupIcon,
+  Trash2,
+  MoreVertical,
+  CircleFadingPlusIcon,
+  ChevronLeftIcon,
+  ChevronRightIcon,
+  ChevronsLeft,
+  ChevronsRight,
+  XIcon,
+  SearchIcon
 } from 'lucide-react';
 export type { LucideIcon } from 'lucide-react';

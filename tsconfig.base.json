@@ -17,9 +17,9 @@
     "noFallthroughCasesInSwitch": true,
     "isolatedModules": true,
     "paths": {
-      "@repo/ui": ["packages/ui/src"],
-      "@repo/theme": ["packages/theme/src"],
-      "@repo/icons": ["packages/icons/src"]
+      "@liftcom/ui": ["packages/ui/src"],
+      "@liftcom/theme": ["packages/theme/src"],
+      "@liftcom/icons": ["packages/icons/src"]
     }
   }
 }
