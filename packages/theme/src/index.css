@@ -1,5 +1,11 @@
 @import "tailwindcss";
 
+/* @liftcom/ui lives outside the mvm app's Vite root, so Tailwind's automatic
+   content detection never scans its source. Without this, utility classes
+   used only inside @liftcom/ui (e.g. the Dialog's centering transform
+   classes) are silently dropped from the generated CSS. */
+@source "../../ui/src";
+
 @import './tokens.css';
 @import "./styles/index.css";
 @import "./themes/index.css";

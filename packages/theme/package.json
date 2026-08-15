@@ -13,6 +13,9 @@
   "files": [
     "src"
   ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
   "peerDependencies": {
     "react": "catalog:",
     "react-dom": "catalog:"

@@ -20,6 +20,10 @@ export interface PasswordFieldProps<TFieldValues extends FieldValues> {
   autoComplete?: string;
   className?: string;
   errorFormatter?: (message: string) => React.ReactNode;
+  /** Accessible label for the visibility toggle when the password is hidden. Defaults to English. */
+  showPasswordLabel?: string;
+  /** Accessible label for the visibility toggle when the password is visible. Defaults to English. */
+  hidePasswordLabel?: string;
 }
 
 export function PasswordField<TFieldValues extends FieldValues>({
@@ -31,6 +35,8 @@ export function PasswordField<TFieldValues extends FieldValues>({
   autoComplete = 'current-password',
   errorFormatter,
   className,
+  showPasswordLabel = 'Show password',
+  hidePasswordLabel = 'Hide password',
 }: PasswordFieldProps<TFieldValues>) {
   const [showPassword, setShowPassword] = React.useState(false);
 
@@ -73,6 +79,7 @@ export function PasswordField<TFieldValues extends FieldValues>({
                   'bg-background',
                   'text-base',
                   'px-5',
+                  'pr-14',
                   'transition-all duration-300 ease-out',
 
                   'hover:border-accent/60',
@@ -100,14 +107,16 @@ export function PasswordField<TFieldValues extends FieldValues>({
                 type="button"
                 variant="ghost"
                 size="icon"
-                tabIndex={-1}
+                disabled={disabled}
+                aria-label={showPassword ? hidePasswordLabel : showPasswordLabel}
+                aria-pressed={showPassword}
                 onClick={() => setShowPassword((v) => !v)}
                 className="
     absolute
-    right-2
-    top-2
-    h-10
-    w-10
+    right-3
+    top-1/2
+    h-9
+    w-9
     -translate-y-1/2
 
     rounded-xl

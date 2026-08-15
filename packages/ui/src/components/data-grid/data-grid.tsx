@@ -213,3 +213,25 @@ export function DataGrid<TData extends object>({
     </div>
   );
 }
+
+{
+  /* <DataGrid<COPNode>
+        data={mockCOPs}
+
+        columns={columns}
+
+        selectable
+
+        onSelectionChange={setSelectedNodes}
+
+        sortable
+
+        sorting={sorting}
+
+        onSortingChange={setSorting}
+
+        pagination={pagination}
+
+        onPaginationChange={setPagination}
+      /> */
+}

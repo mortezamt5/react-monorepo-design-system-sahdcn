@@ -19,6 +19,8 @@ export interface CheckboxFieldProps<TFieldValues extends FieldValues> {
 
   disabled?: boolean;
 
+  ariaLabel?: string;
+
   className?: string;
 }
 
@@ -33,6 +35,8 @@ export function CheckboxField<TFieldValues extends FieldValues>({
 
   disabled,
 
+  ariaLabel,
+
   className,
 }: CheckboxFieldProps<TFieldValues>) {
   return (
@@ -43,7 +47,12 @@ export function CheckboxField<TFieldValues extends FieldValues>({
       render={({ field }) => (
         <FormItem className={cn('flex flex-row items-start space-x-3 space-y-0', className)}>
           <FormControl>
-            <Checkbox checked={field.value} onCheckedChange={field.onChange} disabled={disabled} />
+            <Checkbox
+              checked={field.value}
+              onCheckedChange={field.onChange}
+              disabled={disabled}
+              aria-label={ariaLabel}
+            />
           </FormControl>
 
           <div className="space-y-1 leading-none">

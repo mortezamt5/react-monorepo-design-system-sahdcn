@@ -14,6 +14,8 @@ export {
   Moon,
   PhoneCall,
   PhoneOff,
+  PhoneIncoming,
+  PhoneOutgoing,
   Mic,
   Volume2,
   DoorOpen,
@@ -40,7 +42,6 @@ export {
   ChevronUpIcon,
   House,
   TriangleAlert,
-  PhoneIncoming,
   Pause,
   Play,
   BellRing,
@@ -53,6 +54,13 @@ export {
   Server,
   UserRoundCheck,
   RefreshCcw,
+  Activity,
+  Clock3,
+  Cpu,
+  HardDrive,
+  MemoryStick,
+  Wifi,
+  WifiOff,
   EthernetPort,
   Cloud,
   Grid3X3,
@@ -72,6 +80,8 @@ export {
   ChevronsLeft,
   ChevronsRight,
   XIcon,
-  SearchIcon
+  SearchIcon,
+  RouterIcon,  
+  MonitorCloud
 } from 'lucide-react';
 export type { LucideIcon } from 'lucide-react';
